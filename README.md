@@ -13,7 +13,7 @@ I work on medical image analysis, from 3D scans to microscopy.
 - **Segmentation** — I look for small structures that models miss even when their overall scores look good.
 
 <details>
-<summary><strong>A visual example</strong> · Two predictions, the same score, different mistakes</summary>
+<summary><strong>A visual example</strong> · Same score, different errors</summary>
 
 <br>
 <img src="./assets/overlap.svg" width="100%" alt="A misses a small square. B misses four pixels along a larger square’s edge. Both score 94.7% Dice.">

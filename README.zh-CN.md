@@ -13,7 +13,7 @@
 - **图像分割**　检查整体得分很高时，模型有没有漏掉某些小结构。
 
 <details>
-<summary><strong>看一个小例子</strong>　同样的分数，两种不同的错误</summary>
+<summary><strong>看个例子</strong>　分数相同，错在哪里？</summary>
 
 <br>
 <img src="./assets/overlap.svg" width="100%" alt="A 漏掉整个小方块，B 漏掉大方块边缘的四格，两者的 Dice 都是 94.7%。">

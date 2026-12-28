@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="320" viewBox="0 0 1200 320">
+  <title>Harrison · Medical AI and computer vision</title>
+  <desc>Three translucent imaging planes, with a small coral target and nested teal contours.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".35">
+      <stop stop-color="#101b34"/><stop offset=".62" stop-color="#0b233d"/><stop offset="1" stop-color="#093849"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#1fa3ad" stop-opacity=".32"/><stop offset="1" stop-color="#188eaa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1=".3" x2=".62" y2="1">
+      <stop stop-color="#103856" stop-opacity=".88"/><stop offset=".64" stop-color="#14566b" stop-opacity=".86"/><stop offset="1" stop-color="#268894" stop-opacity=".85"/>
+    </linearGradient>
+    <linearGradient id="edge" x2=".26" y2="1">
+      <stop stop-color="#56baca"/><stop offset=".55" stop-color="#62d6d1"/><stop offset="1" stop-color="#cefff4"/>
+    </linearGradient>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0H0V56" stroke="#80e3eb" fill="none" stroke-opacity=".12" stroke-width="1.2"/>
+      <circle r="1.55" fill="#79c5d2" fill-opacity=".32"/>
+    </pattern>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white"/></linearGradient>
+    <mask id="right"><rect x="458" width="380" height="320" fill="url(#fade)"/><rect x="838" width="362" height="320" fill="white"/></mask>
+    <pattern id="mesh" width="40" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0 8 20 0l20 8-20 8Z" fill="none" stroke="#a2f5ee" stroke-opacity=".18" stroke-width=".85"/>
+    </pattern>
+    <path id="sheet" d="M-198-7 -17-79Q0-86 17-79L198-7Q216 0 198 7L17 79Q0 86-17 79L-198 7Q-216 0-198-7Z"/>
+    <g id="slice">
+      <use xlink:href="#sheet" y="5" fill="#0a263c" stroke="#3c98ab" stroke-width="1.5"/>
+      <use xlink:href="#sheet" fill="url(#glass)" stroke="url(#edge)" stroke-width="2.4"/>
+      <use xlink:href="#sheet" fill="url(#mesh)"/>
+    </g>
+    <path id="outline" d="M-132-3C-131-22-88-18-66-33S-17-52 18-40 46-34 86-30 147 3 110 19 77 26 50 38 6 47-20 36-75 32-106 21-133 9-132-3Z"/>
+    <g id="contours" fill="none" stroke="#76f1dc" stroke-width="2.1">
+      <use xlink:href="#outline" opacity=".55"/>
+      <use xlink:href="#outline" transform="translate(3 0) scale(.87)" opacity=".65"/>
+      <use xlink:href="#outline" transform="translate(7 -1) scale(.72)" opacity=".78"/>
+      <use xlink:href="#outline" transform="translate(12 -2) scale(.57)" opacity=".88"/>
+      <use xlink:href="#outline" transform="translate(18 -2) scale(.42)" stroke-width="4"/>
+      <use xlink:href="#outline" transform="translate(23 -3) scale(.28)" stroke-width="6"/>
+      <use xlink:href="#outline" transform="translate(28 -3) scale(.13)" stroke-width="9"/>
+    </g>
+    <path id="mark" d="M-8 0H8M0-8V8" stroke="#87cddb" stroke-width="1.6"/>
+  </defs>
+  <rect width="1200" height="320" rx="22" fill="url(#sky)"/>
+  <ellipse cx="919" cy="159" rx="374" ry="252" fill="url(#halo)"/>
+  <rect width="1200" height="320" rx="22" fill="url(#grid)" mask="url(#right)"/>
+  <g transform="translate(904 158)">
+    <g stroke="#79c2d0" stroke-dasharray="4 7" stroke-opacity=".5">
+      <path d="M-255-86 253 117M-255 117 253-86M0-136V145"/>
+    </g>
+    <g transform="translate(0 59)" opacity=".78">
+      <use xlink:href="#slice"/><use xlink:href="#contours" transform="translate(-12 6) scale(1 .98)"/>
+    </g>
+    <g transform="translate(0 5)" opacity=".92">
+      <use xlink:href="#slice"/><use xlink:href="#contours" transform="translate(-14 9) scale(1.1 1.02)"/>
+    </g>
+    <g transform="translate(0 -50)">
+      <use xlink:href="#slice"/>
+      <use xlink:href="#outline" fill="#2bd8c0" fill-opacity=".16"/>
+      <use xlink:href="#contours"/>
+      <ellipse cx="33" cy="-3" rx="22" ry="9" fill="#ff9571" opacity=".32"/>
+      <ellipse cx="33" cy="-3" rx="13" ry="5.6" fill="#ff9877" stroke="#ffe6ba" stroke-width="1.8"/>
+      <path d="M33-3V-49h71" fill="none" stroke="#ffba91" stroke-width="2"/>
+      <circle cx="104" cy="-49" r="4" fill="#ffad86"/>
+    </g>
+    <g opacity=".74"><use xlink:href="#mark" x="-232" y="-99"/><use xlink:href="#mark" x="231" y="110"/></g>
+  </g>
+  <g transform="translate(66 0)" font-family="DejaVu Sans, Arial, sans-serif">
+    <g fill="none" stroke-width="4.5" stroke-linecap="round"><path d="m2 61 15-7 15 7-15 7Z" stroke="#ffac89"/><path d="m2 71 15 7 15-7" stroke="#8deadd"/></g>
+    <text x="49" y="73" font-size="20" letter-spacing="4.5" font-weight="bold" fill="#95e4db">RESEARCH &amp; ENGINEERING</text>
+    <text x="-5" y="182" font-size="103" font-weight="bold" letter-spacing="-5.4" fill="#f6f9ff">Harrison</text>
+    <text x="1" y="249" fill="#c1d8e7" font-size="35" letter-spacing="-.65">Medical AI &amp; Computer Vision</text>
+  </g>
+</svg>

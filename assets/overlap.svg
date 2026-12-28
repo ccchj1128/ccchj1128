@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="310" viewBox="0 0 960 310">
+  <title>Equal Dice scores, different errors</title>
+  <desc>The reference has a six by six square and a two by two square. A misses the small square. B misses four cells along the bottom of the large square.</desc>
+  <defs>
+    <pattern id="tiles" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 0H20V20H0Z" stroke="#112b40" stroke-width="2" fill="none"/>
+    </pattern>
+    <pattern id="miss" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#ffc8a1"/>
+      <path d="M-2 2L2-2M0 10L10 0M8 12L12 8" stroke="#a34737" stroke-width="3"/>
+    </pattern>
+    <g id="mask">
+      <rect x="0" y="0" width="220" height="160" fill="#224359" rx="5"/>
+      <path d="M20 20h120v120H20ZM160 40h40v40h-40Z" fill="#66d6c7"/>
+    </g>
+    <rect id="grid" width="220" height="160" rx="5" fill="url(#tiles)"/>
+  </defs>
+  <rect width="960" height="310" rx="18" fill="#10263c"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle" fill="#f0f7ff">
+    <g font-weight="bold" font-size="26">
+      <text x="170" y="47">Reference</text>
+      <text x="480" y="47">A</text>
+      <text x="790" y="47">B</text>
+    </g>
+    <g transform="translate(60 70)">
+      <use xlink:href="#mask"/>
+      <use xlink:href="#grid"/>
+    </g>
+    <g transform="translate(370 70)">
+      <use xlink:href="#mask"/>
+      <rect x="160" y="40" width="40" height="40" fill="url(#miss)"/>
+      <use xlink:href="#grid"/>
+    </g>
+    <g transform="translate(680 70)">
+      <use xlink:href="#mask"/>
+      <rect x="40" y="120" width="80" height="20" fill="url(#miss)"/>
+      <use xlink:href="#grid"/>
+    </g>
+    <g font-size="25">
+      <text x="170" y="277" fill="#a8d9ea">40 pixels</text>
+      <text x="480" y="277" fill="#ffe0c1">Dice 94.7%</text>
+      <text x="790" y="277" fill="#ffe0c1">Dice 94.7%</text>
+    </g>
+  </g>
+</svg>
